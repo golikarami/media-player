@@ -26,4 +26,4 @@ git clone <https://github.com/golikarami/media-player.git>
 cd media-player
 
 ```
-Open index.html in your browser (double-click or right-click → Open with → Browser).
+Open file.html in your browser (double-click or right-click → Open with → Browser).
